@@ -17,4 +17,4 @@ Deployed via GitHub Pages
 📚 Purpose:
 Created as part of the MIST Web Development Project Series, this project focuses on HTML structure, CSS styling, layout design, and frontend creativity.
 
-Link to open:- [Bakery Website](https://keshavkrishnamit.github.io/MIST_Project1_WebDev/)
+Link to open:- [Bakery Website](https://keshavkrishnamit.github.io/WebDev_E-Com_Bakery/)
