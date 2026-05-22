@@ -1,8 +1,8 @@
-🍰 MIST Project 1 – Bakery Website
+### MIST Project 1 – Bakery Website
 
 A modern and visually appealing bakery website built using HTML, CSS, and JavaScript, designed to showcase bakery products, display information about the shop, and attract customers with a clean, delicious-looking interface.
 
-🎯 Features:
+### Features:
 
 Beautiful product gallery with cakes, pastries, and baked items
 
@@ -14,7 +14,7 @@ Fully responsive design for all screen sizes
 
 Deployed via GitHub Pages
 
-📚 Purpose:
+### Purpose:
 Created as part of the MIST Web Development Project Series, this project focuses on HTML structure, CSS styling, layout design, and frontend creativity.
 
 Link to open:- [Bakery Website](https://keshavkrishnamit.github.io/WebDev_E-Com_Bakery/)
